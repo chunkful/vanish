@@ -18,6 +18,7 @@
 
 package net.chunkful.vanish.config;
 
+import java.util.List;
 import space.arim.dazzleconf.engine.Comments;
 import space.arim.dazzleconf.engine.liaison.SubSection;
 
@@ -46,6 +47,11 @@ public interface Config {
 
     default CommandHook playerClickHook() {
         return CommandHook.of("inv %player_name%");
+    }
+
+    @Comments("Extra names for the /vanish command. Requires a restart.")
+    default List<String> commandAliases() {
+        return List.of("v");
     }
 
     default String vanishHostRegex() {
