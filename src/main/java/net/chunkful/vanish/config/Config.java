@@ -51,7 +51,7 @@ public interface Config {
 
     @Comments("Extra names for the /vanish command. Requires a restart.")
     default List<String> commandAliases() {
-        return List.of();
+        return List.of("v");
     }
 
     default String vanishHostRegex() {
