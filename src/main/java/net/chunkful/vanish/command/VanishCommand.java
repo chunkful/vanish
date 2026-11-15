@@ -49,7 +49,7 @@ public class VanishCommand {
     }
 
     public void register() {
-        plugin.getLifecycleManager().registerEventHandler(LifecycleEvents.COMMANDS, event -> event.registrar().register(createCommandNode()));
+        plugin.getLifecycleManager().registerEventHandler(LifecycleEvents.COMMANDS, event -> event.registrar().register(createCommandNode(), config.commandAliases()));
     }
 
     private LiteralCommandNode<CommandSourceStack> createCommandNode() {
