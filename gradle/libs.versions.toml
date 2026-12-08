@@ -8,13 +8,17 @@ runTask = "3.2.0"
 shadow = "9.2.2"
 
 # Dependency versions
-dazzleconf = "2.0.0-M1"
+dazzleconf = "2.0.0-M3"
 discordsrv = "1.28.0"
 jakarta-inject = "2.0.1"
 openinv = "5.3.5"
 paper = "26.2.build.+"
 placeholderapi = "2.12.3"
 solidinjector = "1.1.0-RC2"
+hikaricp = "7.1.0"
+caffeine = "3.3.1"
+driver-mariadb = "4.0.0"
+driver-postgresql = "42.7.15"
 
 [plugins]
 gremlin = { id = "xyz.jpenilla.gremlin-gradle", version.ref = "gremlin" }
@@ -33,3 +37,7 @@ openinv = { group = "com.github.Jikoo", name = "OpenInv", version.ref = "openinv
 paper = { group = "io.papermc.paper", name = "paper-api", version.ref = "paper" }
 placeholderapi = { group = "me.clip", name = "placeholderapi", version.ref = "placeholderapi" }
 solidinjector = { group = "space.arim.injector", name = "injector", version.ref = "solidinjector" }
+hikaricp = { group = "com.zaxxer", name = "HikariCP", version.ref = "hikaricp" }
+caffeine = { group = "com.github.ben-manes.caffeine", name = "caffeine", version.ref = "caffeine" }
+driver-mariadb = { group = "org.mariadb.jdbc", name = "mariadb-java-client", version.ref = "driver-mariadb" }
+driver-postgresql = { group = "org.postgresql", name = "postgresql", version.ref = "driver-postgresql" }

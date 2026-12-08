@@ -18,13 +18,18 @@
 
 package net.chunkful.vanish.storage;
 
+import jakarta.inject.Singleton;
+import net.chunkful.vanish.VanishPlugin;
 import net.chunkful.vanish.config.Config;
+import net.chunkful.vanish.storage.database.SQLStorage;
 
 public final class StorageModule {
 
-    public Storage storage(Config config) {
+    @Singleton
+    public Storage storage(Config config, VanishPlugin vanishPlugin) {
         return switch (config.storageType()) {
             case PERSISTENT_DATA_CONTAINER -> new PersistentDataContainerStorage();
+            case SQL -> new SQLStorage(config, vanishPlugin.getDataPath());
         };
     }
 

@@ -24,6 +24,7 @@ import jakarta.inject.Inject;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
+import org.bukkit.event.player.AsyncPlayerPreLoginEvent;
 import org.bukkit.event.player.PlayerJoinEvent;
 import org.bukkit.event.player.PlayerQuitEvent;
 
@@ -36,6 +37,11 @@ public final class JoinQuitDispatcherListener implements Listener {
     public JoinQuitDispatcherListener(final Storage storage, final EventDispatcher eventDispatcher) {
         this.storage = storage;
         this.eventDispatcher = eventDispatcher;
+    }
+
+    @EventHandler
+    private void onAsyncPreLogin(final AsyncPlayerPreLoginEvent event) {
+        storage.load(event.getUniqueId());
     }
 
     @EventHandler
@@ -59,6 +65,8 @@ public final class JoinQuitDispatcherListener implements Listener {
 
         // This is counterproductive since we want this to stay as long as possible.
         // eventDispatcher.clearEvents(player);
+
+        storage.unload(player.getUniqueId());
     }
 
 }

@@ -32,6 +32,16 @@ final class PersistentDataContainerStorage implements Storage {
     private final NamespacedKey levelOverrideKey = new NamespacedKey("vanish", "level_override");
 
     @Override
+    public void load(UUID uuid) {
+        // No-op
+    }
+
+    @Override
+    public void unload(UUID uuid) {
+        // No-op
+    }
+
+    @Override
     public boolean isVanished(final UUID uuid) {
         final OfflinePlayer player = Bukkit.getOfflinePlayer(uuid);
         if (!player.isOnline() && !player.hasPlayedBefore()) return false;

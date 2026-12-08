@@ -18,7 +18,11 @@
 
 package net.chunkful.vanish.config;
 
+import java.net.URL;
 import java.util.List;
+import java.util.Map;
+import java.util.Set;
+
 import space.arim.dazzleconf.engine.Comments;
 import space.arim.dazzleconf.engine.liaison.SubSection;
 
@@ -64,8 +68,15 @@ public interface Config {
         };
     }
 
+    @SubSection
+    default Storage storage() {
+        return new Storage() {
+        };
+    }
+
     enum StorageType {
         PERSISTENT_DATA_CONTAINER,
+        SQL;
     }
 
     interface Messages {
@@ -128,6 +139,27 @@ public interface Config {
 
         default Message notifyExit() {
             return Message.of("<aqua>%player_name% is no longer invisible.</aqua>");
+        }
+
+    }
+
+    interface Storage {
+
+        default String connectionString() {
+            return "jdbc:mariadb://localhost:3306/vanish";
+        }
+
+        default String username() {
+            return "vanish";
+        }
+
+        default String password() {
+            return "vanish";
+        }
+
+        @Comments("Put additional Hikari properties here")
+        default Map<String, String> properties() {
+            return Map.of();
         }
 
     }

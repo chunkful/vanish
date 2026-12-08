@@ -22,6 +22,10 @@ import java.util.UUID;
 
 public interface Storage {
 
+    void load(UUID uuid);
+
+    void unload(UUID uuid);
+
     boolean isVanished(UUID uuid);
 
     void setVanished(UUID uuid, boolean vanished);

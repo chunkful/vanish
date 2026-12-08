@@ -41,6 +41,10 @@ dependencies {
     runtimeDownload(libs.dazzleconf.yaml)
     runtimeDownload(libs.jakarta.inject)
     runtimeDownload(libs.solidinjector)
+    runtimeDownload(libs.hikaricp)
+    runtimeDownload(libs.caffeine)
+    runtimeDownload(libs.driver.mariadb)
+    runtimeDownload(libs.driver.postgresql)
 
     compileOnly(libs.discordsrv)
     compileOnly(libs.openinv)
