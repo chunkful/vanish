@@ -18,11 +18,11 @@
 
 package net.chunkful.vanish.integration;
 
+import github.scarsz.discordsrv.DiscordSRV;
+import jakarta.inject.Inject;
 import net.chunkful.vanish.VanishPlugin;
 import net.chunkful.vanish.events.VanishEnterEvent;
 import net.chunkful.vanish.events.VanishExitEvent;
-import github.scarsz.discordsrv.DiscordSRV;
-import jakarta.inject.Inject;
 import org.bukkit.Bukkit;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;

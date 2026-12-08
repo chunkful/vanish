@@ -18,9 +18,9 @@
 
 package net.chunkful.vanish.listeners;
 
+import jakarta.inject.Inject;
 import net.chunkful.vanish.config.Config;
 import net.chunkful.vanish.storage.Storage;
-import jakarta.inject.Inject;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;

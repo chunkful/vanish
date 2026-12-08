@@ -18,13 +18,13 @@
 
 package net.chunkful.vanish.listeners.effects;
 
+import io.papermc.paper.threadedregions.scheduler.ScheduledTask;
+import jakarta.inject.Inject;
 import net.chunkful.vanish.VanishPlugin;
 import net.chunkful.vanish.api.VanishApi;
 import net.chunkful.vanish.config.Config;
 import net.chunkful.vanish.events.VanishApplyEffectsEvent;
 import net.chunkful.vanish.events.VanishClearEffectsEvent;
-import io.papermc.paper.threadedregions.scheduler.ScheduledTask;
-import jakarta.inject.Inject;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.minimessage.tag.resolver.Placeholder;
 import org.bukkit.entity.Player;

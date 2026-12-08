@@ -18,10 +18,10 @@
 
 package net.chunkful.vanish.listeners.effects;
 
+import jakarta.inject.Inject;
 import net.chunkful.vanish.VanishPlugin;
 import net.chunkful.vanish.events.VanishApplyEffectsEvent;
 import net.chunkful.vanish.events.VanishClearEffectsEvent;
-import jakarta.inject.Inject;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;

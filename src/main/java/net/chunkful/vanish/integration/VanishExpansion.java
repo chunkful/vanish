@@ -18,12 +18,12 @@
 
 package net.chunkful.vanish.integration;
 
-import net.chunkful.vanish.VanishPlugin;
-import net.chunkful.vanish.api.VanishApi;
 import jakarta.inject.Inject;
 import me.clip.placeholderapi.PlaceholderAPIPlugin;
 import me.clip.placeholderapi.expansion.PlaceholderExpansion;
 import me.clip.placeholderapi.expansion.Relational;
+import net.chunkful.vanish.VanishPlugin;
+import net.chunkful.vanish.api.VanishApi;
 import org.bukkit.Bukkit;
 import org.bukkit.OfflinePlayer;
 import org.bukkit.entity.Player;

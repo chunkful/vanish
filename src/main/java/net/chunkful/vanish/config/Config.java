@@ -18,13 +18,11 @@
 
 package net.chunkful.vanish.config;
 
-import java.net.URL;
-import java.util.List;
-import java.util.Map;
-import java.util.Set;
-
 import space.arim.dazzleconf.engine.Comments;
 import space.arim.dazzleconf.engine.liaison.SubSection;
+
+import java.util.List;
+import java.util.Map;
 
 @Comments("Configuration file for mcmdev's vanish plugin")
 public interface Config {

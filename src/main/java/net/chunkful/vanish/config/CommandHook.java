@@ -62,7 +62,7 @@ public final class CommandHook {
     }
 
     private void dispatch(final Player player, String resolvedCommand) {
-        if(resolvedCommand.startsWith(CONSOLE_PREFIX)) {
+        if (resolvedCommand.startsWith(CONSOLE_PREFIX)) {
             resolvedCommand = resolvedCommand.substring(CONSOLE_PREFIX.length());
             Bukkit.dispatchCommand(Bukkit.getConsoleSender(), resolvedCommand);
         } else {

@@ -19,10 +19,10 @@
 package net.chunkful.vanish.integration;
 
 import com.lishid.openinv.IOpenInv;
+import jakarta.inject.Inject;
 import net.chunkful.vanish.VanishPlugin;
 import net.chunkful.vanish.events.VanishApplyEffectsEvent;
 import net.chunkful.vanish.events.VanishClearEffectsEvent;
-import jakarta.inject.Inject;
 import org.bukkit.Bukkit;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;

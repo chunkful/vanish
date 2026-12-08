@@ -18,8 +18,8 @@
 
 package net.chunkful.vanish.listeners.effects;
 
-import net.chunkful.vanish.api.VanishApi;
 import jakarta.inject.Inject;
+import net.chunkful.vanish.api.VanishApi;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
