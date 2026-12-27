@@ -50,7 +50,7 @@ dependencies {
 paperPluginYaml {
     main = "net.chunkful.vanish.VanishPlugin"
     loader = "xyz.jpenilla.gremlin.runtime.platformsupport.DefaultsPaperPluginLoader"
-    apiVersion = "1.21"
+    apiVersion = "26.2"
     foliaSupported = true
 
     dependencies {
@@ -112,13 +112,13 @@ runPaper {
 
 tasks {
     runServer {
-        minecraftVersion("1.21.11")
+        minecraftVersion("26.2")
     }
     runPaper {
         downloadPluginsSpec {
-            modrinth("luckperms", "v5.5.17-bukkit")
-            modrinth("openinv", "5.3.0")
-            modrinth("placeholderapi", "2.12.2")
+            url("https://cdn.modrinth.com/data/Vebnzrzj/versions/kDV5uNjT/LuckPerms-Bukkit-5.5.95.jar")
+            url("https://cdn.modrinth.com/data/1UlvXbzL/versions/DtpGKTg8/OpenInv.jar")
+            url("https://cdn.modrinth.com/data/lKEzGugV/versions/pIvQcXW8/PlaceholderAPI-2.12.3.jar")
         }
     }
 }
@@ -147,10 +147,10 @@ java {
 }
 
 tasks.compileJava {
-    options.release = 21
+    options.release = 25
 }
 
-val supportedVersions = listOf("1.21.11", "26.1.2", "26.2", "26.3")
+val supportedVersions = listOf("26.2", "26.3", "26.4")
 
 modrinth {
     token = System.getenv("MODRINTH_TOKEN")
